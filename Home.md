@@ -2,7 +2,7 @@
 1/5/17 Notes
 
 ## OS:
-### Filesystem:### HDD, CD ROM, USB, Google Drive, Network, Dropbox, OneDrive
+### Filesystem:  HDD, CD ROM, USB, Google Drive, Network, Dropbox, OneDrive
    
 ### Process: something that runs on computer that does something and talks to kernel
     
