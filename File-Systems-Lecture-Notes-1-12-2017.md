@@ -8,6 +8,7 @@ C:\ users\  => user data (e.g. C:\users\kris\desktop\pictures\kris.jpg)
 
 Below is a picture of the windows C:\ directories
 
+
 \PerfLogs  => where information from apps is logged in windows
 
 Backup user data separately from system data
