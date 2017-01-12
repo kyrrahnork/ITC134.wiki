@@ -2,7 +2,7 @@
 1/5/17 Notes
 
 ## OS Consists Of:
-1. Filesystem:  HDD, CD ROM, USB, Google Drive, Network, Dropbox, OneDrive
+**[[1. Filesystem:]]**  HDD, CD ROM, USB, Google Drive, Network, Dropbox, OneDrive
    
 2. Process: something that runs on computer that does something and talks to kernel
     
