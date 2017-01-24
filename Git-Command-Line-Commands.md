@@ -25,4 +25,4 @@ Push = update (maybe sub-branch, maybe a master branch)
 
 ```git push``` to push the repo back up to github
 
-
+```rmdir /s /q [DIRECTORY NAME]
