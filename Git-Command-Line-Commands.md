@@ -25,4 +25,14 @@ Push = update (maybe sub-branch, maybe a master branch)
 
 ```git push``` to push the repo back up to github
 
-```rmdir /s /q [DIRECTORY NAME]
+```rmdir /s /q [DIRECTORY NAME]``` to remove a directory
+
+```git branch``` to list branches of repo
+
+```git branch [NAME OF BRANCH]``` to create a branch
+
+```git branch -d [NAME OF BRANCH TO BE DELETED]``` deletes branch
+
+```git checkout [NAME OF BRANCH TO SWITCH TO]```switches to a branch
+
+
