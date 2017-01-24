@@ -10,3 +10,5 @@ git push
 Pull request = merge a branch
 
 Push = update (maybe sub-branch, maybe a master branch)
+
+git config --system http.sslcainfo `C:\Users\knork\AppData\Local\Programs\Git\mingw64\ssl\certs\ca-bundle.crt` to point to a location where the cert is
