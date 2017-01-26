@@ -14,13 +14,4 @@
     
 **[[6. Abstractions (containers, zones, virtual machines, Java):]]** way of running other OSs in your OS, separately.
     
-## Root on Linux:
-/home/me -OSX, iOS, android, linux
-
-## Root on Windows:
-C:\users\me -windows
-
-
-### What we did today:
-IN CLASS LAB: created repo on Github and committed changes to hello-world.
 
