@@ -1,4 +1,4 @@
-# Git Command Line Commands
+# GIT COMMAND LINE COMMANDS
 git clone (url: *.git) => to get from cloud to local machine. “A Working Copy”
 
 git add [file] => to add a file 
@@ -34,5 +34,9 @@ Push = update (maybe sub-branch, maybe a master branch)
 ```git branch -d [NAME OF BRANCH TO BE DELETED]``` deletes branch
 
 ```git checkout [NAME OF BRANCH TO SWITCH TO]```switches to a branch
+
+# LINUX COMMANDS
+```
+
 
 
