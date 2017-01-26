@@ -35,6 +35,7 @@ Push = update (maybe sub-branch, maybe a master branch)
 
 ```git checkout [NAME OF BRANCH TO SWITCH TO]```switches to a branch
 
+
 # LINUX COMMANDS
 ```
 
