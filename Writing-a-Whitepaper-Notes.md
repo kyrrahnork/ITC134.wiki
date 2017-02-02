@@ -44,6 +44,7 @@ Project Manager - Anna
 
 Review - Joel, Kyrrah
 
+###RESEARCH
 http://whatis.techtarget.com/definition/machine-learning
 
 http://www.sas.com/en_us/insights/analytics/machine-learning.html
