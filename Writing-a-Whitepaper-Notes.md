@@ -35,4 +35,13 @@ No first person.
 
 Clear thoughts in complete sentences with facts to back them up.
 
+# Group Roles
+Write - All
+
+Visuals - Kyrrah
+
+Project Manager - Anna
+
+Review - Joel, Kyrrah
+
 
