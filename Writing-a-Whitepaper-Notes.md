@@ -26,3 +26,13 @@ not organized to a standard style => very free floating
 ###research
 ###conclusion
 ###bibliography
+
+Audience is someone with a decent understanding of how computers work, has heard of what your topic is by does not understand it in depth.
+
+Professional: no slang. Use formal academic English. No opinions except when declared as such and backed up with information to support it. 
+
+No first person.
+
+Clear thoughts in complete sentences with facts to back them up.
+
+
