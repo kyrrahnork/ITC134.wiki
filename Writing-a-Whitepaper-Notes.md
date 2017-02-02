@@ -48,7 +48,17 @@ Project Manager - Anna
 
 Review - Joel, Kyrrah
 
-###RESEARCH
+###RESEARCH LINKS
+
+https://deeplearning4j.org/
+
+Deeplearning4j aims to be cutting-edge plug and play, more convention than configuration, which allows for fast prototyping for non-researchers. DL4J is customizable at scale. Released under the Apache 2.0 license, all derivatives of DL4J belong to their authors. DL4J can import neural net models from most major frameworks via Keras, including TensorFlow, Caffe, Torch and Theano, bridging the gap between the Python ecosystem and the JVM with a cross-team toolkit for data scientists, data engineers and DevOps.
+
+https://cloud.google.com/products/machine-learning/
+
+https://www.theguardian.com/technology/2016/jun/28/google-says-machine-learning-is-the-future-so-i-tried-it-myself
+
+https://research.google.com/pubs/pub45550.html
 http://whatis.techtarget.com/definition/machine-learning
 
 http://www.sas.com/en_us/insights/analytics/machine-learning.html
