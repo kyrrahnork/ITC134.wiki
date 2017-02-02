@@ -40,6 +40,10 @@ Write - All
 
 Visuals - Kyrrah
 
+Edit - Kyrrah
+
+Outline - Joel
+
 Project Manager - Anna
 
 Review - Joel, Kyrrah
