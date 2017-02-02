@@ -64,3 +64,5 @@ http://whatis.techtarget.com/definition/machine-learning
 http://www.sas.com/en_us/insights/analytics/machine-learning.html
 
 https://www.theguardian.com/technology/2016/jun/28/google-says-machine-learning-is-the-future-so-i-tried-it-myself
+
+https://www.linux.com/news/open-source-projects-are-transforming-machine-learning-and-ai
