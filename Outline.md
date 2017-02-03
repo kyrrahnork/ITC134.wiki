@@ -6,7 +6,7 @@ Outline
 
 3. Introduction 
 
-4 Table of Contents 
+4. Table of Contents 
 
 5. Body
 
