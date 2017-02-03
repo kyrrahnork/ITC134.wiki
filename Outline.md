@@ -31,4 +31,4 @@ Outline
 7. References 
 
 
-During the presentation, it would be cool if we can demo something using Machine Learning. Depending on whether we would be able to put something together in the next week we can see if that is an option. 
+COMMENT: During the presentation, it would be cool if we can demo something using Machine Learning. Depending on whether we would be able to put something together in the next week we can see if that is an option. 
