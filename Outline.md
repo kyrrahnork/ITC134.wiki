@@ -24,7 +24,6 @@ Outline
         * TensorFlow (joel)
 
 6. Conclusion 
-
     a. why does it matter for programmers and web developers? 
     b. why should programmers and web developers be familiar with this technology? (joel)
     c. what are the broader societal implications of this technology? 
