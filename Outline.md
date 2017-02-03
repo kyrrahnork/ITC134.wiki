@@ -13,9 +13,9 @@ Outline
     a. What is machine learning? (we can include a brief history as well)  
 
     b. How is machine learning being used today?    
-* Facebook News Feed     
-* Google search engine    
-* Other applications 
+    * Facebook News Feed     
+    * Google search engine    
+    * Other applications 
 
     c. What are some of the tools? 
         * Deeplearning4J
