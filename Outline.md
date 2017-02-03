@@ -18,10 +18,10 @@ Outline
     * Other applications 
 
     c. What are some of the tools? 
-        * Deeplearning4J
-        * Google Cloud Machine Learning Platform
-        * Scikit-Learn (joel)
-        * TensorFlow (joel)
+    * Deeplearning4J
+    * Google Cloud Machine Learning Platform
+    * Scikit-Learn (joel)
+    * TensorFlow (joel)
 
 6. Conclusion 
     a. why does it matter for programmers and web developers? 
