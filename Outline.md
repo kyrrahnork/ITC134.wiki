@@ -10,11 +10,11 @@ Outline
 
 5. Body
 
-    a. What is machine learning? (we can include a brief history as well)  
+    a. What is machine learning? (we can include a brief history as well)(kyrrah)  
 
     b. How is machine learning being used today?    
     * Facebook News Feed     
-    * Google search engine    
+    * Google search engine   (kyrrah) 
     * Other applications 
 
     c. What are some of the tools? 
