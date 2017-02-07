@@ -92,5 +92,6 @@ A recent study from Carnegie Mellon University created  fake personas both male 
 
 
 https://www.linkedin.com/pulse/unintended-consequences-negative-impact-new-machine-learning-lebanon
+http://www.andrew.cmu.edu/user/danupam/dtd-pets15.pdf
 
 
