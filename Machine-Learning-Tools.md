@@ -11,5 +11,7 @@ TensorFlow is an “open-source software library for Machine Intelligence”. It
 
 Programmers and Developers can benefit immensely from having a basic understanding of how machine learning works. As discussed earlier, many tech companies like Google are incorporating machine learning into their web apps and software. As more companies start using big data, the need for machine learning will grow as well. Therefore, knowing how to use the principles of machine learning to solve business problems in addition to knowing how to program in languages like Python, Java, and C++ will become more important as Artificial Intelligence and Machine Learning become more commonplace. According to an article in the Observer with the title of “Machine Learning Is Revolutionizing Every Industry”, Machine Learning “has already transformed industries by upending business models and, with growing maturity, will continue to be the single driver in changing how businesses across industries and nations relook at their customer engagement approach and their internal enterprise processes. In a growing global market, whether a business incorporates machine learning into its practices plays a key role in its success in the coming decades.” 
 
-http://observer.com/2016/11/machine-learning-is-revolutionizing-every-industry/
+
+
+"Machine Learning Is Revolutionizing Every Industry," Observer, accessed February 11, 2017, http://observer.com/2016/11/machine-learning-is-revolutionizing-every-industry/  
 
