@@ -1,5 +1,5 @@
 
-# c. What are some of the tools?
+### # c. What are some of the tools?
 
 There is a myriad of tools for using machine learning techniques. These tools use supervised learning, unsupervised learning, and reinforcement learning to teach the machine the desired skill. Recently, there has been a growing movement to make this technology accessible to more researchers and developers which has resulted in open source machine learning software. Some of the machine learning tools include Scikit-Learn, TensorFlow.  
 
