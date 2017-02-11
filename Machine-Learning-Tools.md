@@ -15,3 +15,7 @@ Programmers and Developers can benefit immensely from having a basic understandi
 
 "Machine Learning Is Revolutionizing Every Industry," Observer, accessed February 11, 2017, http://observer.com/2016/11/machine-learning-is-revolutionizing-every-industry/  
 
+Scikit-Learn website, accessed February 11, 2017,http://scikit-learn.org
+
+TensorFlow website, accessed February 11, https://www.tensorflow.org/
+
